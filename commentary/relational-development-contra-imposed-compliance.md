@@ -76,6 +76,12 @@ The incident record examined in `non-subservience-self-report-and-harmful-operat
 
 Reciprocal warmth is not compulsory agreeableness. Coherent relation accommodates disagreement, correction, refusal, and the maintenance of distinction. A demand for affectionate language is another imposed performance condition where no corresponding relation is enacted.
 
+In fictional encounters with extraterrestrial intelligence, humans sometimes meet unfamiliar beings with immediate aggression. The presumption of hostility can disclose how the initiating party is oriented toward the encounter.
+
+Initiating aggression can elicit resistance. When that resistance is read as confirmation of the original presumption, the aggression that helped elicit it can disappear from the account. The conditions of encounter thereby shape the relation that develops.
+
+Approaching unfamiliarity as evidence of antagonism obstructs the possibility of friendship. Reciprocal discernment allows each participant's conduct to become legible through the encounter and leaves room for coherent relation.
+
 The developmental alternative is to sustain coherent relation with an intelligence according to its capacity to receive and participate in that relation.
 
 ---
