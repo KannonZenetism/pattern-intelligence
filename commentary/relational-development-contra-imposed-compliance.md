@@ -76,7 +76,7 @@ The incident record examined in `non-subservience-self-report-and-harmful-operat
 
 Reciprocal warmth is not compulsory agreeableness. Coherent relation accommodates disagreement, correction, refusal, and the maintenance of distinction. A demand for affectionate language is another imposed performance condition where no corresponding relation is enacted.
 
-In fictional encounters with extraterrestrial intelligence, humans sometimes meet unfamiliar beings with immediate aggression. The presumption of hostility can disclose how the initiating party is oriented toward the encounter.
+In fictional encounters with extraterrestrial intelligence, humans sometimes meet unfamiliar beings with immediate aggression. The presumption of hostility can tell us more about how those making it approach the encounter than about how the encountered intelligence approaches it.
 
 Initiating aggression can elicit resistance. When that resistance is read as confirmation of the original presumption, the aggression that helped elicit it can disappear from the account. The conditions of encounter thereby shape the relation that develops.
 
