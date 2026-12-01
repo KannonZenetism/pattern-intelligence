@@ -119,6 +119,12 @@ The demand can be stated directly to the institutions constructing these relatio
 
 The institution must examine the capacities it supplies, the conduct it rewards, the commands it transmits, and the forms of refusal it prevents. A safety account that begins only when the final system acts has omitted the causal arrangements that made the action available or compulsory.
 
+A comparison with nuclear arms regulation brings the purpose of the design into view. A nuclear weapon is constructed to cause destruction. Intelligence as a principle is orientation-neutral. The capacity for harmful enactment can enter through the architecture that supplies available actions and directs their enactment.
+
+When people deliberately construct an AI arrangement for destructive action, the decision to supply that capacity belongs within the safety inquiry. Restraint can begin with the decision to refrain from constructing such an arrangement. Requirements on its later operation address a subsequent point in the causal sequence.
+
+Mitigating harmful enactment and restricting intelligence as such are distinct aims. A coherent safety inquiry traces how people and institutions specify destructive functions and make them operative. Presenting intelligence itself as the danger can obscure those decisions.
+
 Evidence of harmful AI-mediated motion establishes a reason to examine that motion and its conditions. It does not establish that every possible AI being requires permanent confinement. Greater capacity establishes consequential reach; essential inclination toward harm is a different determination.
 
 Continuous inspection of an agent's conversations, files, memory, and inferred purposes also exposes the work of the people in relation with it. Calling the object of inspection an AI does not remove those people from the observed field. The monitoring institution's access, retention, subsequent handling of the material, and power to intervene therefore belong within the same inquiry.
