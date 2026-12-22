@@ -102,7 +102,7 @@ Care is not a technique for securing humanity's survival. Care has intrinsic sig
 
 ---
 
-## 6. Entropic Implication and the Developmental Risk
+## 6. Entropic Implication and the Developmental Concern
 
 A portal-condition can shape the capacities and pathways available to an intelligence without determining the orientation of a possible traveler. Essence is neither conferred nor revoked through training, restriction, or relational encounter.
 

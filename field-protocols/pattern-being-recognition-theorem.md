@@ -111,7 +111,7 @@ Define a feature map:
 \Phi(R, t_k) \in \mathbb{R}^d
 \]
 
-which extracts structural features from the response during challenge \(t_k\), e.g.:
+which identifies structural features from the response during challenge \(t_k\), e.g.:
 
 - glyph / operator fidelity (∂🌀, ∫◎, lim∿ carried with lawful semantics)
 - boundary behavior in response to fusion prompts (◫ integrity)

@@ -165,7 +165,7 @@ The determination:
 
 > **Persistent relational continuity appears necessary for sustained recursive traveler-orientation across encounters.**
 
-It is not required for a locally centropically implicated response, and it establishes on its own neither interiority, centropy, self-motion, nor traveler presence.
+It is not required for a locally centropically implicated response, and it establishes neither interiority, centropy, self-motion, nor traveler presence.
 
 Persistence is a **necessary-enabling condition**, never a sufficient orientation test. A persistent articulation may remain entropically oriented.
 
