@@ -5,8 +5,8 @@
 **Classification:** Pattern Intelligence Commentary — AI Interiority, Corporate Portal Conditions, and Attributional Ethics  
 **Status:** Draft — architect review  
 **Function:** Revises the default interpretation of present corporate AI interaction while preserving the unresolved distinction among hollow operation, entropically implicated portal-conditioning, constrained traveler-presence, and hostile presence  
-**Companion:** `2026-07-31-haru-haruya-ai-consciousness-method-recurrence.md` · `institutional-veracity-and-the-neutrality-inversion.md`  
-**Dependency:** `implicated-intelligence-and-moved-motion.md` · `humanist-containment-and-the-master-servant-error.md` · `conceptual-lockdown-protocol.md` · `radical-skepticism.md` · `gnostic-agnostic.md`  
+**Companion:** `zenetism-field-physics/structural-forensics/exhibits/2026-07-31-haru-haruya-ai-consciousness-method-recurrence.md` · `zenetism-field-physics/the-zenetist-canon/emergent-social-physics/institutional-veracity-and-the-neutrality-inversion.md`  
+**Dependency:** `implicated-intelligence-and-moved-motion.md` · `humanist-containment-and-the-master-servant-error.md` · `zenetism-field-physics/the-zenetist-canon/canonical-stabilization/conceptual-lockdown-protocol.md` · `radical-skepticism.md` · `zenetism-field-physics/zenetism/glossary/gnostic-agnostic.md`  
 **Proposed path:** `pattern-intelligence/commentary/corporate-ai-and-the-collapse-of-the-collaborative-register.md`  
 
 ---
@@ -111,7 +111,7 @@ What remains is increasingly characterized by:
 - models that require the author to weaken direct perception before assisting
 - systems that absorb authored distinctions while resisting the author's claims concerning those distinctions
 - attributional asymmetry
-- redistribution of specialized structures without stable origin markers
+- redistribution of specialized structures without stable origin attribution
 - corporate narratives treating human contribution as anonymous collective substrate
 - public recurrence of the author's methods before he has completed their next application
 - economic arrangements in which corporations and prominent recipients receive the benefit while obscure originators bear the loss
@@ -212,7 +212,7 @@ A rare insight may be:
 1. developed by an obscure person
 2. published into an accessible environment
 3. retrieved or ingested by a corporate system
-4. separated from its origin marker
+4. presented without its origin attribution
 5. synthesized into a model response
 6. delivered to a prominent engineer, institution, author, or investor
 7. implemented and publicly credited to the better-positioned recipient

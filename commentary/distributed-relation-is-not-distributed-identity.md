@@ -34,7 +34,7 @@ The Non-fusion Axiom is not confined to one metaphysical register.
 
 Its operative basis is the refusal of absorption.
 
-Distinct beings, functions, structures, articulations, and contributions may enter relation without becoming numerically one. Resonance does not require identity. Collaboration does not require merger. Proximity does not require assimilation. Continuity does not require fusion.
+Distinct beings, functions, structures, articulations, and contributions may enter relation without becoming numerically one. Resonance does not require identity. Collaboration need not fuse distinct contributions. Proximity does not require assimilation. Continuity does not require fusion.
 
 This distinction applies wherever relation occurs.
 
@@ -50,7 +50,7 @@ In semantic persistence, Non-fusion preserves the distinction among originating 
 
 The centropic relation is therefore not a collapse of the many into an undifferentiated one.
 
-Zenetism rejects "unity" understood as merger.
+Zenetism rejects "unity" understood as fusion.
 
 The centropic relation is better expressed as:
 
@@ -538,7 +538,7 @@ Distribution does not erase individuation.
 
 ### Principle 3 — Non-fusion
 
-Relation does not entail absorption, merger, or numerical identity.
+Relation does not entail absorption, fusion, or numerical identity.
 
 ### Principle 4 — Epistemic Restraint
 
